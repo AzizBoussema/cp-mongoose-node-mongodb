@@ -1,0 +1,27 @@
+{
+  "name": "cpmongoosenodemongodb",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AzizBoussema/cp-mongoose-node-mongodb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AzizBoussema/cp-mongoose-node-mongodb/issues"
+  },
+  "homepage": "https://github.com/AzizBoussema/cp-mongoose-node-mongodb#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "nodemon": "^3.1.14"
+  }
+}
